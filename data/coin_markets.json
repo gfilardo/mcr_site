@@ -1,0 +1,1595 @@
+[
+  {
+    "id": "bitcoin",
+    "name": "Bitcoin",
+    "symbol": "btc",
+    "marketCapAth": 2486073086655,
+    "marketCap": 956569421485,
+    "imageName": "bitcoin.png",
+    "startDate": "2013-04-28"
+  },
+  {
+    "id": "ethereum",
+    "name": "Ethereum",
+    "symbol": "eth",
+    "marketCapAth": 582817007170,
+    "marketCap": 178467913849,
+    "imageName": "ethereum.png",
+    "startDate": "2015-08-08"
+  },
+  {
+    "id": "ripple",
+    "name": "XRP",
+    "symbol": "xrp",
+    "marketCapAth": 210472490159,
+    "marketCap": 49893433635,
+    "imageName": "xrp.png",
+    "startDate": "2013-08-04"
+  },
+  {
+    "id": "tether",
+    "name": "Tether",
+    "symbol": "usdt",
+    "marketCapAth": 189845395143,
+    "marketCap": 171827022080,
+    "imageName": "tether.png",
+    "startDate": "2015-02-25"
+  },
+  {
+    "id": "binancecoin",
+    "name": "BNB",
+    "symbol": "bnb",
+    "marketCapAth": 182467251280,
+    "marketCap": 58931740650,
+    "imageName": "bnb.png",
+    "startDate": "2017-09-16"
+  },
+  {
+    "id": "solana",
+    "name": "Solana",
+    "symbol": "sol",
+    "marketCapAth": 134328267645,
+    "marketCap": 34500047564,
+    "imageName": "solana.png",
+    "startDate": "2020-04-11"
+  },
+  {
+    "id": "cardano",
+    "name": "Cardano",
+    "symbol": "ada",
+    "marketCapAth": 95003730488,
+    "marketCap": 4754152153,
+    "imageName": "cardano.png",
+    "startDate": "2017-10-18"
+  },
+  {
+    "id": "dogecoin",
+    "name": "Dogecoin",
+    "symbol": "doge",
+    "marketCapAth": 88794768977,
+    "marketCap": 7518597405,
+    "imageName": "dogecoin.png",
+    "startDate": "2013-12-15"
+  },
+  {
+    "id": "usd-coin",
+    "name": "USDC",
+    "symbol": "usdc",
+    "marketCapAth": 79617224110,
+    "marketCap": 69704742454,
+    "imageName": "usdc.png",
+    "startDate": "2018-10-18"
+  },
+  {
+    "id": "bitcoin-cash",
+    "name": "Bitcoin Cash",
+    "symbol": "bch",
+    "marketCapAth": 63855944427,
+    "marketCap": 3750987157,
+    "imageName": "bitcoin_cash.png",
+    "startDate": "2017-08-02"
+  },
+  {
+    "id": "polkadot",
+    "name": "Polkadot",
+    "symbol": "dot",
+    "marketCapAth": 56578310063,
+    "marketCap": 935870295,
+    "imageName": "polkadot.jpg",
+    "startDate": "2020-08-23"
+  },
+  {
+    "id": "shiba-inu",
+    "name": "Shiba Inu",
+    "symbol": "shib",
+    "marketCapAth": 41191243533,
+    "marketCap": 1911996306,
+    "imageName": "shiba_inu.png",
+    "startDate": "2021-05-16"
+  },
+  {
+    "id": "tron",
+    "name": "TRON",
+    "symbol": "trx",
+    "marketCapAth": 35821142503,
+    "marketCap": 25562820917,
+    "imageName": "tron.png",
+    "startDate": "2017-11-09"
+  },
+  {
+    "id": "avalanche-2",
+    "name": "Avalanche",
+    "symbol": "avax",
+    "marketCapAth": 30066351594,
+    "marketCap": 2634577356,
+    "imageName": "avalanche.png",
+    "startDate": "2020-09-22"
+  },
+  {
+    "id": "figure-heloc",
+    "name": "Figure Heloc",
+    "symbol": "figr_heloc",
+    "marketCapAth": 29517642072,
+    "marketCap": 29329870559,
+    "imageName": "figure_heloc.png",
+    "startDate": "2025-09-02"
+  },
+  {
+    "id": "zcash",
+    "name": "Zcash",
+    "symbol": "zec",
+    "marketCapAth": 28027248011,
+    "marketCap": 12685520512,
+    "imageName": "zcash.png",
+    "startDate": "2016-10-29"
+  },
+  {
+    "id": "litecoin",
+    "name": "Litecoin",
+    "symbol": "ltc",
+    "marketCapAth": 25677759330,
+    "marketCap": 2996673458,
+    "imageName": "litecoin.png",
+    "startDate": "2013-04-28"
+  },
+  {
+    "id": "the-open-network",
+    "name": "Gram (prev. Toncoin)",
+    "symbol": "gram",
+    "marketCapAth": 25230760778,
+    "marketCap": 2234274861,
+    "imageName": "gram__prev__toncoin_.png",
+    "startDate": "2022-11-03"
+  },
+  {
+    "id": "crypto-com-chain",
+    "name": "Cronos",
+    "symbol": "cro",
+    "marketCapAth": 22766071274,
+    "marketCap": 1778073838,
+    "imageName": "cronos.png",
+    "startDate": "2019-03-17"
+  },
+  {
+    "id": "uniswap",
+    "name": "Uniswap",
+    "symbol": "uni",
+    "marketCapAth": 22531045773,
+    "marketCap": 2313345290,
+    "imageName": "uniswap.png",
+    "startDate": "2020-09-17"
+  },
+  {
+    "id": "chainlink",
+    "name": "Chainlink",
+    "symbol": "link",
+    "marketCapAth": 22037403035,
+    "marketCap": 5586064554,
+    "imageName": "chainlink.png",
+    "startDate": "2017-11-09"
+  },
+  {
+    "id": "hyperliquid",
+    "name": "Hyperliquid",
+    "symbol": "hype",
+    "marketCapAth": 21858415713,
+    "marketCap": 14247615973,
+    "imageName": "hyperliquid.jpg",
+    "startDate": "2024-11-29"
+  },
+  {
+    "id": "internet-computer",
+    "name": "Internet Computer",
+    "symbol": "icp",
+    "marketCapAth": 18537096879,
+    "marketCap": 846847173,
+    "imageName": "internet_computer.png",
+    "startDate": "2021-05-22"
+  },
+  {
+    "id": "rain",
+    "name": "Rain",
+    "symbol": "rain",
+    "marketCapAth": 17920268729,
+    "marketCap": 1301871272,
+    "imageName": "rain.png",
+    "startDate": "2025-11-11"
+  },
+  {
+    "id": "eos",
+    "name": "EOS",
+    "symbol": "eos",
+    "marketCapAth": 17545853249,
+    "marketCap": 0,
+    "imageName": "eos.png",
+    "startDate": "2017-07-09"
+  },
+  {
+    "id": "ethereum-classic",
+    "name": "Ethereum Classic",
+    "symbol": "etc",
+    "marketCapAth": 17164632587,
+    "marketCap": 730091012,
+    "imageName": "ethereum_classic.png",
+    "startDate": "2016-07-25"
+  },
+  {
+    "id": "vechain",
+    "name": "VeChain",
+    "symbol": "vet",
+    "marketCapAth": 16916710835,
+    "marketCap": 340358866,
+    "imageName": "vechain.png",
+    "startDate": "2018-07-27"
+  },
+  {
+    "id": "stellar",
+    "name": "Stellar",
+    "symbol": "xlm",
+    "marketCapAth": 16798005006,
+    "marketCap": 4424767043,
+    "imageName": "stellar.jpg",
+    "startDate": "2014-08-06"
+  },
+  {
+    "id": "sui",
+    "name": "Sui",
+    "symbol": "sui",
+    "marketCapAth": 15926827307,
+    "marketCap": 2440119558,
+    "imageName": "sui.png",
+    "startDate": "2023-05-03"
+  },
+  {
+    "id": "ethena-usde",
+    "name": "Ethena USDe",
+    "symbol": "usde",
+    "marketCapAth": 14849052198,
+    "marketCap": 4664371284,
+    "imageName": "ethena_usde.png",
+    "startDate": "2024-01-05"
+  },
+  {
+    "id": "iota",
+    "name": "IOTA",
+    "symbol": "iota",
+    "marketCapAth": 14589140073,
+    "marketCap": 122617485,
+    "imageName": "iota.png",
+    "startDate": "2017-06-14"
+  },
+  {
+    "id": "hedera-hashgraph",
+    "name": "Hedera",
+    "symbol": "hbar",
+    "marketCapAth": 14366468224,
+    "marketCap": 2105629682,
+    "imageName": "hedera.png",
+    "startDate": "2019-09-18"
+  },
+  {
+    "id": "okb",
+    "name": "OKB",
+    "symbol": "okb",
+    "marketCapAth": 14340743027,
+    "marketCap": 1823528808,
+    "imageName": "okb.png",
+    "startDate": "2018-06-21"
+  },
+  {
+    "id": "theta-token",
+    "name": "Theta Network",
+    "symbol": "theta",
+    "marketCapAth": 14012980205,
+    "marketCap": 123515636,
+    "imageName": "theta_network.png",
+    "startDate": "2018-01-24"
+  },
+  {
+    "id": "pi-network",
+    "name": "Pi Network",
+    "symbol": "pi",
+    "marketCapAth": 13552545379,
+    "marketCap": 620533230,
+    "imageName": "pi_network.jpg",
+    "startDate": "2025-03-05"
+  },
+  {
+    "id": "whitebit",
+    "name": "WhiteBIT Coin",
+    "symbol": "wbt",
+    "marketCapAth": 13477670909,
+    "marketCap": 5815548217,
+    "imageName": "whitebit_coin.png",
+    "startDate": "2022-10-21"
+  },
+  {
+    "id": "algorand",
+    "name": "Algorand",
+    "symbol": "algo",
+    "marketCapAth": 13397094706,
+    "marketCap": 907040742,
+    "imageName": "algorand.png",
+    "startDate": "2019-06-22"
+  },
+  {
+    "id": "monero",
+    "name": "Monero",
+    "symbol": "xmr",
+    "marketCapAth": 13208485751,
+    "marketCap": 6307537675,
+    "imageName": "monero.png",
+    "startDate": "2014-05-21"
+  },
+  {
+    "id": "near",
+    "name": "NEAR Protocol",
+    "symbol": "near",
+    "marketCapAth": 12462550402,
+    "marketCap": 3390711289,
+    "imageName": "near_protocol.jpg",
+    "startDate": "2020-11-23"
+  },
+  {
+    "id": "cosmos",
+    "name": "Cosmos Hub",
+    "symbol": "atom",
+    "marketCapAth": 12451582328,
+    "marketCap": 545731971,
+    "imageName": "cosmos_hub.png",
+    "startDate": "2019-03-16"
+  },
+  {
+    "id": "filecoin",
+    "name": "Filecoin",
+    "symbol": "fil",
+    "marketCapAth": 12306583040,
+    "marketCap": 339103001,
+    "imageName": "filecoin.png",
+    "startDate": "2020-10-15"
+  },
+  {
+    "id": "usds",
+    "name": "USDS",
+    "symbol": "usds",
+    "marketCapAth": 12004742055,
+    "marketCap": 7126583472,
+    "imageName": "usds.webp",
+    "startDate": "2024-10-27"
+  },
+  {
+    "id": "dash",
+    "name": "Dash",
+    "symbol": "dash",
+    "marketCapAth": 11598093711,
+    "marketCap": 368019233,
+    "imageName": "dash.png",
+    "startDate": "2014-02-14"
+  },
+  {
+    "id": "bitget-token",
+    "name": "Bitget Token",
+    "symbol": "bgb",
+    "marketCapAth": 11421751390,
+    "marketCap": 903788399,
+    "imageName": "bitget_token.png",
+    "startDate": "2022-11-12"
+  },
+  {
+    "id": "pepe",
+    "name": "Pepe",
+    "symbol": "pepe",
+    "marketCapAth": 11100016888,
+    "marketCap": 1550069495,
+    "imageName": "pepe.jpeg",
+    "startDate": "2023-04-20"
+  },
+  {
+    "id": "dai",
+    "name": "Dai",
+    "symbol": "dai",
+    "marketCapAth": 9951881495,
+    "marketCap": 4207844957,
+    "imageName": "dai.png",
+    "startDate": "2019-11-19"
+  },
+  {
+    "id": "leo-token",
+    "name": "LEO Token",
+    "symbol": "leo",
+    "marketCapAth": 9545243193,
+    "marketCap": 8552590809,
+    "imageName": "leo_token.png",
+    "startDate": "2019-05-23"
+  },
+  {
+    "id": "official-trump",
+    "name": "Official Trump",
+    "symbol": "trump",
+    "marketCapAth": 8792418837,
+    "marketCap": 242461523,
+    "imageName": "official_trump.png",
+    "startDate": "2025-01-18"
+  },
+  {
+    "id": "mantle",
+    "name": "Mantle",
+    "symbol": "mnt",
+    "marketCapAth": 8752531834,
+    "marketCap": 783946613,
+    "imageName": "mantle.png",
+    "startDate": "2023-07-25"
+  },
+  {
+    "id": "bitcoin-cash-sv",
+    "name": "Bitcoin SV",
+    "symbol": "bsv",
+    "marketCapAth": 8150425986,
+    "marketCap": 285827287,
+    "imageName": "bitcoin_sv.png",
+    "startDate": "2018-11-27"
+  },
+  {
+    "id": "aave",
+    "name": "Aave",
+    "symbol": "aave",
+    "marketCapAth": 7953335447,
+    "marketCap": 1345828303,
+    "imageName": "aave.png",
+    "startDate": "2020-10-03"
+  },
+  {
+    "id": "aptos",
+    "name": "Aptos",
+    "symbol": "apt",
+    "marketCapAth": 7890290618,
+    "marketCap": 299046974,
+    "imageName": "aptos.png",
+    "startDate": "2022-10-20"
+  },
+  {
+    "id": "memecore",
+    "name": "MemeCore",
+    "symbol": "m",
+    "marketCapAth": 7589194726,
+    "marketCap": 1226620376,
+    "imageName": "memecore.png",
+    "startDate": "2025-07-08"
+  },
+  {
+    "id": "canton-network",
+    "name": "Canton",
+    "symbol": "cc",
+    "marketCapAth": 7084551103,
+    "marketCap": 2788654402,
+    "imageName": "canton.png",
+    "startDate": "2025-11-10"
+  },
+  {
+    "id": "pancakeswap-token",
+    "name": "PancakeSwap",
+    "symbol": "cake",
+    "marketCapAth": 6756647986,
+    "marketCap": 471198248,
+    "imageName": "pancakeswap.png",
+    "startDate": "2020-10-21"
+  },
+  {
+    "id": "world-liberty-financial",
+    "name": "World Liberty Financial",
+    "symbol": "wlfi",
+    "marketCapAth": 6656403821,
+    "marketCap": 180586815,
+    "imageName": "world_liberty_financial.png",
+    "startDate": "2025-09-01"
+  },
+  {
+    "id": "fetch-ai",
+    "name": "Artificial Superintelligence Alliance",
+    "symbol": "fet",
+    "marketCapAth": 6386270116,
+    "marketCap": 197597249,
+    "imageName": "artificial_superintelligence_alliance.png",
+    "startDate": "2019-06-26"
+  },
+  {
+    "id": "the-graph",
+    "name": "The Graph",
+    "symbol": "grt",
+    "marketCapAth": 6046696212,
+    "marketCap": 156166011,
+    "imageName": "the_graph.png",
+    "startDate": "2020-12-17"
+  },
+  {
+    "id": "polygon-ecosystem-token",
+    "name": "POL (ex-MATIC)",
+    "symbol": "pol",
+    "marketCapAth": 5986951855,
+    "marketCap": 663265077,
+    "imageName": "pol__ex_matic_.png",
+    "startDate": "2023-10-27"
+  },
+  {
+    "id": "ethena",
+    "name": "Ethena",
+    "symbol": "ena",
+    "marketCapAth": 5589843038,
+    "marketCap": 1374841541,
+    "imageName": "ethena.png",
+    "startDate": "2024-04-02"
+  },
+  {
+    "id": "maker",
+    "name": "Maker",
+    "symbol": "mkr",
+    "marketCapAth": 5497466249,
+    "marketCap": 0,
+    "imageName": "maker.png",
+    "startDate": "2018-01-17"
+  },
+  {
+    "id": "render-token",
+    "name": "Render",
+    "symbol": "render",
+    "marketCapAth": 5426505548,
+    "marketCap": 594812570,
+    "imageName": "render.png",
+    "startDate": "2020-11-12"
+  },
+  {
+    "id": "usd1-wlfi",
+    "name": "USD1",
+    "symbol": "usd1",
+    "marketCapAth": 5382514743,
+    "marketCap": 2078248094,
+    "imageName": "usd1.png",
+    "startDate": "2025-04-23"
+  },
+  {
+    "id": "bitway",
+    "name": "Bitway",
+    "symbol": "btw",
+    "marketCapAth": 5353323211,
+    "marketCap": 2877251760,
+    "imageName": "bitway.png",
+    "startDate": "2026-03-03"
+  },
+  {
+    "id": "blockstack",
+    "name": "Stacks",
+    "symbol": "stx",
+    "marketCapAth": 5304780103,
+    "marketCap": 371913246,
+    "imageName": "stacks.png",
+    "startDate": "2019-11-07"
+  },
+  {
+    "id": "quant-network",
+    "name": "Quant",
+    "symbol": "qnt",
+    "marketCapAth": 5286768720,
+    "marketCap": 1660907269,
+    "imageName": "quant.jpg",
+    "startDate": "2018-09-18"
+  },
+  {
+    "id": "bittensor",
+    "name": "Bittensor",
+    "symbol": "tao",
+    "marketCapAth": 5251065561,
+    "marketCap": 1736024606,
+    "imageName": "bittensor.jpeg",
+    "startDate": "2023-11-17"
+  },
+  {
+    "id": "immutable-x",
+    "name": "Immutable",
+    "symbol": "imx",
+    "marketCapAth": 5045217952,
+    "marketCap": 63995661,
+    "imageName": "immutable.png",
+    "startDate": "2021-11-11"
+  },
+  {
+    "id": "kaspa",
+    "name": "Kaspa",
+    "symbol": "kas",
+    "marketCapAth": 4994803245,
+    "marketCap": 664863318,
+    "imageName": "kaspa.png",
+    "startDate": "2022-08-09"
+  },
+  {
+    "id": "ondo-finance",
+    "name": "Ondo",
+    "symbol": "ondo",
+    "marketCapAth": 4941511984,
+    "marketCap": 1066436623,
+    "imageName": "ondo.png",
+    "startDate": "2024-01-20"
+  },
+  {
+    "id": "arbitrum",
+    "name": "Arbitrum",
+    "symbol": "arb",
+    "marketCapAth": 4820530717,
+    "marketCap": 716477197,
+    "imageName": "arbitrum.jpg",
+    "startDate": "2023-03-23"
+  },
+  {
+    "id": "optimism",
+    "name": "Optimism",
+    "symbol": "op",
+    "marketCapAth": 4718775970,
+    "marketCap": 140211644,
+    "imageName": "optimism.png",
+    "startDate": "2022-06-02"
+  },
+  {
+    "id": "virtual-protocol",
+    "name": "Virtuals Protocol",
+    "symbol": "virtual",
+    "marketCapAth": 4612756012,
+    "marketCap": 173270457,
+    "imageName": "virtuals_protocol.png",
+    "startDate": "2024-03-23"
+  },
+  {
+    "id": "dogwifcoin",
+    "name": "dogwifhat",
+    "symbol": "wif",
+    "marketCapAth": 4579796517,
+    "marketCap": 114456088,
+    "imageName": "dogwifhat.jpg",
+    "startDate": "2023-12-21"
+  },
+  {
+    "id": "injective-protocol",
+    "name": "Injective",
+    "symbol": "inj",
+    "marketCapAth": 4538593321,
+    "marketCap": 496070615,
+    "imageName": "injective.png",
+    "startDate": "2020-10-21"
+  },
+  {
+    "id": "first-digital-usd",
+    "name": "First Digital USD",
+    "symbol": "fdusd",
+    "marketCapAth": 4418950180,
+    "marketCap": 255086742,
+    "imageName": "first_digital_usd.png",
+    "startDate": "2023-08-05"
+  },
+  {
+    "id": "chainopera-ai",
+    "name": "ChainOpera AI",
+    "symbol": "coai",
+    "marketCapAth": 4296868324,
+    "marketCap": 32664379,
+    "imageName": "chainopera_ai.png",
+    "startDate": "2025-09-25"
+  },
+  {
+    "id": "paypal-usd",
+    "name": "PayPal USD",
+    "symbol": "pyusd",
+    "marketCapAth": 4209369701,
+    "marketCap": 2487953186,
+    "imageName": "paypal_usd.png",
+    "startDate": "2023-09-09"
+  },
+  {
+    "id": "bonk",
+    "name": "Bonk",
+    "symbol": "bonk",
+    "marketCapAth": 4030727165,
+    "marketCap": 168681233,
+    "imageName": "bonk.jpg",
+    "startDate": "2023-01-04"
+  },
+  {
+    "id": "celestia",
+    "name": "Celestia",
+    "symbol": "tia",
+    "marketCapAth": 3920897920,
+    "marketCap": 238124270,
+    "imageName": "celestia.jpg",
+    "startDate": "2023-10-31"
+  },
+  {
+    "id": "worldcoin-wld",
+    "name": "Worldcoin",
+    "symbol": "wld",
+    "marketCapAth": 3920440373,
+    "marketCap": 778355340,
+    "imageName": "worldcoin.jpeg",
+    "startDate": "2023-07-24"
+  },
+  {
+    "id": "aster-2",
+    "name": "Aster",
+    "symbol": "aster",
+    "marketCapAth": 3823240046,
+    "marketCap": 996200040,
+    "imageName": "aster.png",
+    "startDate": "2025-09-19"
+  },
+  {
+    "id": "jupiter-exchange-solana",
+    "name": "Jupiter",
+    "symbol": "jup",
+    "marketCapAth": 3714079707,
+    "marketCap": 656394717,
+    "imageName": "jupiter.png",
+    "startDate": "2024-01-31"
+  },
+  {
+    "id": "tether-gold",
+    "name": "Tether Gold",
+    "symbol": "xaut",
+    "marketCapAth": 3563188882,
+    "marketCap": 3000245693,
+    "imageName": "tether_gold.png",
+    "startDate": "2020-01-27"
+  },
+  {
+    "id": "global-dollar",
+    "name": "Global Dollar",
+    "symbol": "usdg",
+    "marketCapAth": 3551945832,
+    "marketCap": 2538112073,
+    "imageName": "global_dollar.png",
+    "startDate": "2025-10-10"
+  },
+  {
+    "id": "lido-dao",
+    "name": "Lido DAO",
+    "symbol": "ldo",
+    "marketCapAth": 3366915398,
+    "marketCap": 156327696,
+    "imageName": "lido_dao.png",
+    "startDate": "2021-01-05"
+  },
+  {
+    "id": "myx-finance",
+    "name": "MYX Finance",
+    "symbol": "myx",
+    "marketCapAth": 3327069691,
+    "marketCap": 7252707,
+    "imageName": "myx_finance.jpg",
+    "startDate": "2025-05-06"
+  },
+  {
+    "id": "gatechain-token",
+    "name": "Gate",
+    "symbol": "gt",
+    "marketCapAth": 3195006251,
+    "marketCap": 730062337,
+    "imageName": "gate.png",
+    "startDate": "2019-12-12"
+  },
+  {
+    "id": "sonic-3",
+    "name": "Sonic",
+    "symbol": "s",
+    "marketCapAth": 3144502271,
+    "marketCap": 109009757,
+    "imageName": "sonic.png",
+    "startDate": "2025-01-04"
+  },
+  {
+    "id": "hashnote-usyc",
+    "name": "Circle USYC",
+    "symbol": "usyc",
+    "marketCapAth": 3126758108,
+    "marketCap": 2521087262,
+    "imageName": "circle_usyc.png",
+    "startDate": "2025-10-10"
+  },
+  {
+    "id": "floki",
+    "name": "FLOKI",
+    "symbol": "floki",
+    "marketCapAth": 3121649595,
+    "marketCap": 136601971,
+    "imageName": "floki.png",
+    "startDate": "2022-03-09"
+  },
+  {
+    "id": "pump-fun",
+    "name": "Pump.fun",
+    "symbol": "pump",
+    "marketCapAth": 3037273237,
+    "marketCap": 821561346,
+    "imageName": "pump_fun.jpg",
+    "startDate": "2025-07-14"
+  },
+  {
+    "id": "plasma",
+    "name": "Plasma",
+    "symbol": "xpl",
+    "marketCapAth": 3005036069,
+    "marketCap": 126157079,
+    "imageName": "plasma.png",
+    "startDate": "2025-09-25"
+  },
+  {
+    "id": "ripple-usd",
+    "name": "Ripple USD",
+    "symbol": "rlusd",
+    "marketCapAth": 2981296999,
+    "marketCap": 2935107686,
+    "imageName": "ripple_usd.png",
+    "startDate": "2025-10-10"
+  },
+  {
+    "id": "blackrock-usd-institutional-digital-liquidity-fund",
+    "name": "BlackRock USD Institutional Digital Liquidity Fund",
+    "symbol": "buidl",
+    "marketCapAth": 2923750306,
+    "marketCap": 2084397349,
+    "imageName": "blackrock_usd_institutional_digital_liquidity_fund.png",
+    "startDate": "2025-02-12"
+  },
+  {
+    "id": "sei-network",
+    "name": "Sei",
+    "symbol": "sei",
+    "marketCapAth": 2923166832,
+    "marketCap": 198028966,
+    "imageName": "sei.png",
+    "startDate": "2023-08-15"
+  },
+  {
+    "id": "jasmycoin",
+    "name": "JasmyCoin",
+    "symbol": "jasmy",
+    "marketCapAth": 2800009575,
+    "marketCap": 135779852,
+    "imageName": "jasmycoin.jpg",
+    "startDate": "2021-10-30"
+  },
+  {
+    "id": "pudgy-penguins",
+    "name": "Pudgy Penguins",
+    "symbol": "pengu",
+    "marketCapAth": 2708368145,
+    "marketCap": 204873033,
+    "imageName": "pudgy_penguins.png",
+    "startDate": "2024-12-17"
+  },
+  {
+    "id": "c1usd",
+    "name": "Currency One USD",
+    "symbol": "c1usd",
+    "marketCapAth": 2706825219,
+    "marketCap": 0,
+    "imageName": "currency_one_usd.webp",
+    "startDate": "2025-10-01"
+  },
+  {
+    "id": "pax-gold",
+    "name": "PAX Gold",
+    "symbol": "paxg",
+    "marketCapAth": 2595852655,
+    "marketCap": 1621889802,
+    "imageName": "pax_gold.png",
+    "startDate": "2020-08-01"
+  },
+  {
+    "id": "curve-dao-token",
+    "name": "Curve DAO",
+    "symbol": "crv",
+    "marketCapAth": 2565964210,
+    "marketCap": 204225226,
+    "imageName": "curve_dao.png",
+    "startDate": "2020-08-15"
+  },
+  {
+    "id": "movement",
+    "name": "Movement",
+    "symbol": "move",
+    "marketCapAth": 2533280362,
+    "marketCap": 18047690,
+    "imageName": "movement.png",
+    "startDate": "2024-12-09"
+  },
+  {
+    "id": "ondo-us-dollar-yield",
+    "name": "Ondo US Dollar Yield",
+    "symbol": "usdy",
+    "marketCapAth": 2401447162,
+    "marketCap": 2361488534,
+    "imageName": "ondo_us_dollar_yield.png",
+    "startDate": "2025-10-10"
+  },
+  {
+    "id": "raydium",
+    "name": "Raydium",
+    "symbol": "ray",
+    "marketCapAth": 2379235096,
+    "marketCap": 311299073,
+    "imageName": "raydium.jpg",
+    "startDate": "2021-02-23"
+  },
+  {
+    "id": "hash-2",
+    "name": "Provenance Blockchain",
+    "symbol": "hash",
+    "marketCapAth": 2357113532,
+    "marketCap": 397499125,
+    "imageName": "provenance_blockchain.png",
+    "startDate": "2025-08-02"
+  },
+  {
+    "id": "kaia",
+    "name": "Kaia",
+    "symbol": "kaia",
+    "marketCapAth": 2321648113,
+    "marketCap": 151134127,
+    "imageName": "kaia.png",
+    "startDate": "2024-10-31"
+  },
+  {
+    "id": "sky",
+    "name": "Sky",
+    "symbol": "sky",
+    "marketCapAth": 2286328029,
+    "marketCap": 944462435,
+    "imageName": "sky.jpg",
+    "startDate": "2025-06-06"
+  },
+  {
+    "id": "falcon-finance",
+    "name": "Falcon USD",
+    "symbol": "usdf",
+    "marketCapAth": 2258079322,
+    "marketCap": 1576228885,
+    "imageName": "falcon_usd.png",
+    "startDate": "2025-02-25"
+  },
+  {
+    "id": "spiko-amundi-overnight-swap-fund-eur",
+    "name": "Spiko Amundi Overnight Swap Fund (EUR)",
+    "symbol": "eursafo",
+    "marketCapAth": 2250150153,
+    "marketCap": 2250045801,
+    "imageName": "spiko_amundi_overnight_swap_fund__eur_.png",
+    "startDate": "2026-04-23"
+  },
+  {
+    "id": "xdce-crowd-sale",
+    "name": "XDC Network",
+    "symbol": "xdc",
+    "marketCapAth": 2228726814,
+    "marketCap": 488442742,
+    "imageName": "xdc_network.png",
+    "startDate": "2021-01-17"
+  },
+  {
+    "id": "nexo",
+    "name": "NEXO",
+    "symbol": "nexo",
+    "marketCapAth": 2193597889,
+    "marketCap": 544425198,
+    "imageName": "nexo.png",
+    "startDate": "2018-05-05"
+  },
+  {
+    "id": "fartcoin",
+    "name": "Fartcoin",
+    "symbol": "fartcoin",
+    "marketCapAth": 2152803818,
+    "marketCap": 55758188,
+    "imageName": "fartcoin.jpg",
+    "startDate": "2024-10-21"
+  },
+  {
+    "id": "kucoin-shares",
+    "name": "KuCoin",
+    "symbol": "kcs",
+    "marketCapAth": 2114725853,
+    "marketCap": 600555469,
+    "imageName": "kucoin.png",
+    "startDate": "2017-11-08"
+  },
+  {
+    "id": "doublezero",
+    "name": "DoubleZero",
+    "symbol": "2z",
+    "marketCapAth": 2100464806,
+    "marketCap": 75126141,
+    "imageName": "doublezero.png",
+    "startDate": "2025-10-02"
+  },
+  {
+    "id": "flare-networks",
+    "name": "Flare",
+    "symbol": "flr",
+    "marketCapAth": 2018781522,
+    "marketCap": 359619636,
+    "imageName": "flare.png",
+    "startDate": "2023-01-10"
+  },
+  {
+    "id": "spx6900",
+    "name": "SPX6900",
+    "symbol": "spx",
+    "marketCapAth": 2005778272,
+    "marketCap": 221690258,
+    "imageName": "spx6900.png",
+    "startDate": "2024-03-07"
+  },
+  {
+    "id": "conflux-token",
+    "name": "Conflux",
+    "symbol": "cfx",
+    "marketCapAth": 1998438466,
+    "marketCap": 141082944,
+    "imageName": "conflux.png",
+    "startDate": "2021-04-28"
+  },
+  {
+    "id": "morpho",
+    "name": "Morpho",
+    "symbol": "morpho",
+    "marketCapAth": 1968257844,
+    "marketCap": 911441567,
+    "imageName": "morpho.png",
+    "startDate": "2025-10-10"
+  },
+  {
+    "id": "htx-dao",
+    "name": "HTX DAO",
+    "symbol": "htx",
+    "marketCapAth": 1961671696,
+    "marketCap": 1150993990,
+    "imageName": "htx_dao.png",
+    "startDate": "2025-10-11"
+  },
+  {
+    "id": "pyth-network",
+    "name": "Pyth Network",
+    "symbol": "pyth",
+    "marketCapAth": 1913445996,
+    "marketCap": 330967850,
+    "imageName": "pyth_network.png",
+    "startDate": "2023-11-22"
+  },
+  {
+    "id": "usual-usd",
+    "name": "Usual USD",
+    "symbol": "usd0",
+    "marketCapAth": 1864330187,
+    "marketCap": 534554225,
+    "imageName": "usual_usd.png",
+    "startDate": "2024-08-28"
+  },
+  {
+    "id": "midnight-3",
+    "name": "Midnight",
+    "symbol": "night",
+    "marketCapAth": 1852718133,
+    "marketCap": 659179683,
+    "imageName": "midnight.png",
+    "startDate": "2025-12-09"
+  },
+  {
+    "id": "usdd",
+    "name": "USDD",
+    "symbol": "usdd",
+    "marketCapAth": 1801976373,
+    "marketCap": 1445772475,
+    "imageName": "usdd.jpg",
+    "startDate": "2025-10-10"
+  },
+  {
+    "id": "bfusd",
+    "name": "BFUSD",
+    "symbol": "bfusd",
+    "marketCapAth": 1701898105,
+    "marketCap": 1318653942,
+    "imageName": "bfusd.png",
+    "startDate": "2025-08-20"
+  },
+  {
+    "id": "united-stables",
+    "name": "United Stables",
+    "symbol": "u",
+    "marketCapAth": 1678880578,
+    "marketCap": 1678824446,
+    "imageName": "united_stables.jpg",
+    "startDate": "2025-12-19"
+  },
+  {
+    "id": "venice-token",
+    "name": "Venice Token",
+    "symbol": "vvv",
+    "marketCapAth": 1538244220,
+    "marketCap": 1110142155,
+    "imageName": "venice_token.png",
+    "startDate": "2025-10-10"
+  },
+  {
+    "id": "four",
+    "name": "Four",
+    "symbol": "form",
+    "marketCapAth": 1528781063,
+    "marketCap": 52209547,
+    "imageName": "four.jpg",
+    "startDate": "2025-08-29"
+  },
+  {
+    "id": "open-usd",
+    "name": "Open USD",
+    "symbol": "ousd",
+    "marketCapAth": 1498249869,
+    "marketCap": 1493673648,
+    "imageName": "open_usd.png",
+    "startDate": "2026-10-03"
+  },
+  {
+    "id": "akedo",
+    "name": "Akedo",
+    "symbol": "ake",
+    "marketCapAth": 1471946358,
+    "marketCap": 13266896,
+    "imageName": "akedo.png",
+    "startDate": "2025-10-16"
+  },
+  {
+    "id": "usdgo",
+    "name": "USDGO",
+    "symbol": "usdgo",
+    "marketCapAth": 1418025814,
+    "marketCap": 1127517804,
+    "imageName": "usdgo.png",
+    "startDate": "2026-03-20"
+  },
+  {
+    "id": "just",
+    "name": "JUST",
+    "symbol": "jst",
+    "marketCapAth": 1388089699,
+    "marketCap": 1211300056,
+    "imageName": "just.jpg",
+    "startDate": "2025-10-10"
+  },
+  {
+    "id": "dexe",
+    "name": "DeXe",
+    "symbol": "dexe",
+    "marketCapAth": 1363127658,
+    "marketCap": 30812854,
+    "imageName": "dexe.png",
+    "startDate": "2020-12-07"
+  },
+  {
+    "id": "lighter",
+    "name": "Lighter",
+    "symbol": "lit",
+    "marketCapAth": 1328808354,
+    "marketCap": 479365634,
+    "imageName": "lighter.png",
+    "startDate": "2025-12-30"
+  },
+  {
+    "id": "pieverse",
+    "name": "Pieverse",
+    "symbol": "pieverse",
+    "marketCapAth": 1303305717,
+    "marketCap": 1306884778,
+    "imageName": "pieverse.png",
+    "startDate": "2025-11-20"
+  },
+  {
+    "id": "superstate-short-duration-us-government-securities-fund-ustb",
+    "name": "Invesco Short Duration US Government Securities Fund",
+    "symbol": "ustb",
+    "marketCapAth": 1296502166,
+    "marketCap": 757888729,
+    "imageName": "invesco_short_duration_us_government_securities_fund.png",
+    "startDate": "2025-10-10"
+  },
+  {
+    "id": "starknet",
+    "name": "Starknet",
+    "symbol": "strk",
+    "marketCapAth": 1128984678,
+    "marketCap": 313893705,
+    "imageName": "starknet.png",
+    "startDate": "2025-10-11"
+  },
+  {
+    "id": "trinique",
+    "name": "TNQ",
+    "symbol": "tnq",
+    "marketCapAth": 1117897973,
+    "marketCap": 0,
+    "imageName": "tnq.png",
+    "startDate": "2025-02-17"
+  },
+  {
+    "id": "aerodrome-finance",
+    "name": "Aerodrome Finance",
+    "symbol": "aero",
+    "marketCapAth": 1073907844,
+    "marketCap": 56210495,
+    "imageName": "aerodrome_finance.png",
+    "startDate": "2025-10-10"
+  },
+  {
+    "id": "eutbl",
+    "name": "Spiko EU T-Bills Money Market Fund",
+    "symbol": "eutbl",
+    "marketCapAth": 1061186854,
+    "marketCap": 487494963,
+    "imageName": "spiko_eu_t_bills_money_market_fund.png",
+    "startDate": "2025-10-16"
+  },
+  {
+    "id": "janus-henderson-anemoy-aaa-clo-fund",
+    "name": "Janus Henderson Anemoy AAA CLO Fund",
+    "symbol": "jaaa",
+    "marketCapAth": 1027144035,
+    "marketCap": 613278775,
+    "imageName": "janus_henderson_anemoy_aaa_clo_fund.png",
+    "startDate": "2025-11-13"
+  },
+  {
+    "id": "blockchain-capital",
+    "name": "Blockchain Capital",
+    "symbol": "bcap",
+    "marketCapAth": 985748168,
+    "marketCap": 0,
+    "imageName": "blockchain_capital.png",
+    "startDate": "2025-10-10"
+  },
+  {
+    "id": "stable-2",
+    "name": "​​Stable",
+    "symbol": "stable",
+    "marketCapAth": 982972748,
+    "marketCap": 259890222,
+    "imageName": "__stable.png",
+    "startDate": "2025-12-08"
+  },
+  {
+    "id": "newton-project",
+    "name": "AB",
+    "symbol": "ab",
+    "marketCapAth": 982869397,
+    "marketCap": 51393375,
+    "imageName": "ab.png",
+    "startDate": "2025-06-13"
+  },
+  {
+    "id": "vaulta",
+    "name": "Vaulta",
+    "symbol": "a",
+    "marketCapAth": 981338075,
+    "marketCap": 90766572,
+    "imageName": "vaulta.png",
+    "startDate": "2025-06-05"
+  },
+  {
+    "id": "quack-ai",
+    "name": "Quack AI",
+    "symbol": "q",
+    "marketCapAth": 944616328,
+    "marketCap": 122472707,
+    "imageName": "quack_ai.png",
+    "startDate": "2025-10-20"
+  },
+  {
+    "id": "berachain-bera",
+    "name": "Berachain",
+    "symbol": "bera",
+    "marketCapAth": 944331229,
+    "marketCap": 24711486,
+    "imageName": "berachain.png",
+    "startDate": "2025-02-06"
+  },
+  {
+    "id": "layerzero",
+    "name": "LayerZero",
+    "symbol": "zro",
+    "marketCapAth": 898551028,
+    "marketCap": 420736370,
+    "imageName": "layerzero.jpeg",
+    "startDate": "2025-10-10"
+  },
+  {
+    "id": "pearl-2",
+    "name": "Pearl",
+    "symbol": "pearl",
+    "marketCapAth": 896613333,
+    "marketCap": 650637115,
+    "imageName": "pearl.png",
+    "startDate": "2026-06-22"
+  },
+  {
+    "id": "ether-fi",
+    "name": "Ether.fi",
+    "symbol": "ethfi",
+    "marketCapAth": 837532000,
+    "marketCap": 350596174,
+    "imageName": "ether_fi.jpeg",
+    "startDate": "2025-10-10"
+  },
+  {
+    "id": "bianrensheng",
+    "name": "币安人生 (BinanceLife)",
+    "symbol": "币安人生",
+    "marketCapAth": 817606729,
+    "marketCap": 487572390,
+    "imageName": "______binancelife_.png",
+    "startDate": "2025-10-31"
+  },
+  {
+    "id": "gho",
+    "name": "GHO",
+    "symbol": "gho",
+    "marketCapAth": 763800445,
+    "marketCap": 709614974,
+    "imageName": "gho.png",
+    "startDate": "2025-10-10"
+  },
+  {
+    "id": "beldex",
+    "name": "Beldex",
+    "symbol": "bdx",
+    "marketCapAth": 745305251,
+    "marketCap": 541547130,
+    "imageName": "beldex.png",
+    "startDate": "2025-10-13"
+  },
+  {
+    "id": "aia",
+    "name": "DeAgentAI",
+    "symbol": "aia",
+    "marketCapAth": 745241188,
+    "marketCap": 2847482,
+    "imageName": "deagentai.png",
+    "startDate": "2025-09-18"
+  },
+  {
+    "id": "sofiusd",
+    "name": "SoFiUSD",
+    "symbol": "sofid",
+    "marketCapAth": 712458017,
+    "marketCap": 712414332,
+    "imageName": "sofiusd.png",
+    "startDate": "2026-08-18"
+  },
+  {
+    "id": "true-usd",
+    "name": "TrueUSD",
+    "symbol": "tusd",
+    "marketCapAth": 599204050,
+    "marketCap": 494153924,
+    "imageName": "trueusd.png",
+    "startDate": "2025-11-16"
+  },
+  {
+    "id": "a7a5",
+    "name": "A7A5",
+    "symbol": "a7a5",
+    "marketCapAth": 527808432,
+    "marketCap": 0,
+    "imageName": "a7a5.png",
+    "startDate": "2026-01-15"
+  },
+  {
+    "id": "euro-coin",
+    "name": "EURC",
+    "symbol": "eurc",
+    "marketCapAth": 524766809,
+    "marketCap": 520904232,
+    "imageName": "eurc.png",
+    "startDate": "2025-11-09"
+  },
+  {
+    "id": "bobo-coin",
+    "name": "BOBO [OLD]",
+    "symbol": "bobo",
+    "marketCapAth": 137219597,
+    "marketCap": 113614,
+    "imageName": "bobo__old_.png",
+    "startDate": "2024-07-10"
+  },
+  {
+    "id": "ritual",
+    "name": "Ritual",
+    "symbol": "ritual",
+    "marketCapAth": 81819784,
+    "marketCap": 95556061,
+    "imageName": "ritual.jpg",
+    "startDate": "2026-10-28"
+  },
+  {
+    "id": "nacho-the-kat",
+    "name": "Nacho the Kat",
+    "symbol": "nacho",
+    "marketCapAth": 63611967,
+    "marketCap": 1426088,
+    "imageName": "nacho_the_kat.png",
+    "startDate": "2024-10-24"
+  },
+  {
+    "id": "black-phoenix",
+    "name": "Black Phoenix",
+    "symbol": "bpx",
+    "marketCapAth": 10876836,
+    "marketCap": 64532,
+    "imageName": "black_phoenix.jpg",
+    "startDate": "2024-10-29"
+  },
+  {
+    "id": "apxusd",
+    "name": "apxUSD",
+    "symbol": "apxusd",
+    "marketCapAth": 0,
+    "marketCap": 256458387,
+    "imageName": "apxusd.png"
+  },
+  {
+    "id": "build-on",
+    "name": "BUILDon",
+    "symbol": "b",
+    "marketCapAth": 0,
+    "marketCap": 81713418,
+    "imageName": "buildon.jpg"
+  },
+  {
+    "id": "decred",
+    "name": "Decred",
+    "symbol": "dcr",
+    "marketCapAth": 0,
+    "marketCap": 168758899,
+    "imageName": "decred.png"
+  },
+  {
+    "id": "haedal",
+    "name": "Haedal Protocol",
+    "symbol": "haedal",
+    "marketCapAth": 0,
+    "marketCap": 3020373,
+    "imageName": "haedal_protocol.jpg"
+  },
+  {
+    "id": "janus-henderson-anemoy-treasury-fund",
+    "name": "Janus Henderson Anemoy Treasury Fund",
+    "symbol": "jtrsy",
+    "marketCapAth": 0,
+    "marketCap": 16798853,
+    "imageName": "janus_henderson_anemoy_treasury_fund.png"
+  },
+  {
+    "id": "kite-2",
+    "name": "Kite",
+    "symbol": "kite",
+    "marketCapAth": 0,
+    "marketCap": 176360505,
+    "imageName": "kite.png"
+  },
+  {
+    "id": "megausd",
+    "name": "MegaUSD",
+    "symbol": "usdm",
+    "marketCapAth": 0,
+    "marketCap": 17321038,
+    "imageName": "megausd.png"
+  },
+  {
+    "id": "ousg",
+    "name": "Ondo Short-Term U.S. Government Bond Fund",
+    "symbol": "ousg",
+    "marketCapAth": 0,
+    "marketCap": 313513817,
+    "imageName": "ondo_short_term_u_s__government_bond_fund.png"
+  },
+  {
+    "id": "pippin",
+    "name": "pippin",
+    "symbol": "pippin",
+    "marketCapAth": 0,
+    "marketCap": 9717046,
+    "imageName": "pippin.png"
+  },
+  {
+    "id": "ravedao",
+    "name": "RaveDAO",
+    "symbol": "rave",
+    "marketCapAth": 0,
+    "marketCap": 19687247,
+    "imageName": "ravedao.jpeg"
+  },
+  {
+    "id": "river",
+    "name": "River",
+    "symbol": "river",
+    "marketCapAth": 0,
+    "marketCap": 38852931,
+    "imageName": "river.png"
+  },
+  {
+    "id": "siren-2",
+    "name": "Siren",
+    "symbol": "siren",
+    "marketCapAth": 0,
+    "marketCap": 15204172,
+    "imageName": "siren.png"
+  },
+  {
+    "id": "skyai",
+    "name": "SkyAI",
+    "symbol": "skyai",
+    "marketCapAth": 0,
+    "marketCap": 51796768,
+    "imageName": "skyai.png"
+  },
+  {
+    "id": "story-2",
+    "name": "Data Network",
+    "symbol": "data",
+    "marketCapAth": 0,
+    "marketCap": 20003987,
+    "imageName": "data_network.png"
+  },
+  {
+    "id": "terra-luna",
+    "name": "Terra Luna Classic",
+    "symbol": "lunc",
+    "marketCapAth": 0,
+    "marketCap": 213762089,
+    "imageName": "terra_luna_classic.png"
+  },
+  {
+    "id": "unibase",
+    "name": "Unibase",
+    "symbol": "ub",
+    "marketCapAth": 0,
+    "marketCap": 210719203,
+    "imageName": "unibase.png"
+  },
+  {
+    "id": "usdai",
+    "name": "USDai",
+    "symbol": "usdai",
+    "marketCapAth": 0,
+    "marketCap": 130827110,
+    "imageName": "usdai.png"
+  },
+  {
+    "id": "ylds",
+    "name": "YLDS",
+    "symbol": "ylds",
+    "marketCapAth": 0,
+    "marketCap": 206199660,
+    "imageName": "ylds.png"
+  }
+]
